@@ -178,7 +178,7 @@
     <value>Aktif bağlantıları göster</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>Bloke edilmiş programları göster (Son 5 dakika içindeki)</value>
+    <value>Engellenen uygulamaları göster (son 5 dakika veya en yeni 30 kayıt)</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Bağlantılar - TinyWall</value>

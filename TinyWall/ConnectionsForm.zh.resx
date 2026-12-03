@@ -178,7 +178,7 @@
     <value>显示活跃连接</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>显示拦截应用（最近5分钟）</value>
+    <value>显示被拦截的应用（最近5分钟或最新30条记录）</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>连接 - TinyWall</value>

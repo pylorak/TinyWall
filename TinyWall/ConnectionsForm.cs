@@ -169,14 +169,14 @@ namespace pylorak.TinyWall
 
                 var filteredLog = new List<FirewallLogEntry>();
                 TimeSpan refSpan = TimeSpan.FromMinutes(5);
-                for (int i = 0; i < fwLog.Length; ++i)
+                for (int i = fwLog.Length - 1; i >= 0; --i)
                 {
                     FirewallLogEntry newEntry = fwLog[i];
 
-                    // Ignore log entries older than refSpan
-                    TimeSpan span = now - newEntry.Timestamp;
-                    if (span > refSpan)
-                        continue;
+                    // The log is sorted ascending, so once an old entry is reached after
+                    // collecting 30 distinct applications, no earlier entry can be needed.
+                    if (((now - newEntry.Timestamp) > refSpan) && (filteredLog.Count >= 30))
+                        break;
 
                     // This is a list of blocked applications, so only list each application once
                     // with its most recent block for the same filter group.
@@ -190,7 +190,6 @@ namespace pylorak.TinyWall
                             if (oldEntry.Equals(newEntry, false))
                             {
                                 matchFound = true;
-                                oldEntry.Timestamp = newEntry.Timestamp;
                                 break;
                             }
                         }
