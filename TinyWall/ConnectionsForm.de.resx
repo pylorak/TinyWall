@@ -175,7 +175,7 @@
     <value>Zeige aktive Verbindungen</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>Zeige gesperrte Anwendungen (der letzten 5 Minuten)</value>
+    <value>Zeige gesperrte Anwendungen (in den letzten 5 Minuten oder die 30 neuesten Einträge)</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Verbindungen - TinyWall</value>

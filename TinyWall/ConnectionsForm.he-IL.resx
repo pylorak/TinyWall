@@ -178,7 +178,7 @@
     <value>צפייה בחיבורי-רשת פעילים</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>צפייה ביישומים אחרונים שנחסמו (ב-5 הדקות האחרונות)</value>
+    <value>צפייה ביישומים שנחסמו (ב-5 הדקות האחרונות או ב-30 הרשומות החדשות ביותר)</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>חיבורי-רשת - TinyWall</value>
