@@ -495,6 +495,15 @@ namespace pylorak.TinyWall.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Windows is configured to omit the service SID.
+        /// </summary>
+        internal static string ServiceSidDisabled {
+            get {
+                return ResourceManager.GetString("ServiceSidDisabled", resourceCulture);
+            }
+        }
+
+        /// <summary>
         ///   Looks up a localized string similar to The configuration has changed while you modified the preferences. To prevent losing settings, please make your changes again..
         /// </summary>
         internal static string SettingHaveChangedRetry {

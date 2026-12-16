@@ -216,6 +216,18 @@ namespace pylorak.Windows.Services
         }
 
         [SecurityPermission(SecurityAction.LinkDemand, UnmanagedCode = true)]
+        public bool IsServiceSidDisabled(string serviceName)
+        {
+            const uint SERVICE_SID_TYPE_NONE = 0;
+            using var service = OpenService(serviceName, ServiceAccessRights.SERVICE_QUERY_CONFIG);
+            if (!NativeMethods.QueryServiceSidInfo(service, ServiceConfig2InfoLevel.SERVICE_CONFIG_SERVICE_SID_INFO,
+                out uint sidType, sizeof(uint), out _))
+                throw new Win32Exception(Marshal.GetLastWin32Error());
+
+            return sidType == SERVICE_SID_TYPE_NONE;
+        }
+
+        [SecurityPermission(SecurityAction.LinkDemand, UnmanagedCode = true)]
         public uint GetStartupMode(string serviceName)
         {
             using var service = OpenService(serviceName, ServiceAccessRights.SERVICE_QUERY_CONFIG);
