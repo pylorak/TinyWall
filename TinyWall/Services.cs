@@ -1,9 +1,12 @@
 ﻿using DarkModeForms;
+using Microsoft.Samples.TaskDialog;
 using Microsoft.Win32;
 using pylorak.Windows;
+using pylorak.Windows.Services;
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.ServiceProcess;
 using System.Windows.Forms;
 
@@ -83,7 +86,32 @@ namespace pylorak.TinyWall
 
         private void btnOK_Click(object sender, EventArgs e)
         {
-            this.SelectedServiceName = listView.SelectedItems[0].SubItems[1].Text;
+            string serviceName = listView.SelectedItems[0].SubItems[1].Text;
+            bool sidDisabled;
+            try
+            {
+                using var scm = new ServiceControlManager();
+                sidDisabled = scm.IsServiceSidDisabled(serviceName);
+            }
+            catch (Win32Exception)
+            {
+                // A protected or deleted service may not be queryable. Keep the existing selection behavior.
+                sidDisabled = false;
+            }
+
+            if (sidDisabled)
+            {
+                var result = Utils.ShowMessageBox(
+                    Resources.Messages.ServiceSidDisabled,
+                    Resources.Messages.TinyWall,
+                    TaskDialogCommonButtons.Yes | TaskDialogCommonButtons.No,
+                    TaskDialogIcon.Warning,
+                    this);
+                if (result != DialogResult.Yes)
+                    return;
+            }
+
+            this.SelectedServiceName = serviceName;
             this.SelectedServiceExec = listView.SelectedItems[0].SubItems[2].Text;
             this.DialogResult = System.Windows.Forms.DialogResult.OK;
         }

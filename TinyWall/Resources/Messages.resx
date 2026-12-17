@@ -452,4 +452,10 @@ The selected executable could be part of {0}. To ensure that this application ca
   <data name="WildcardPatternFileMissing" xml:space="preserve">
     <value>Original file must exist to set a new pattern.</value>
   </data>
+  <data name="ServiceSidDisabled" xml:space="preserve">
+    <value>Windows is configured to omit the service SID. This exception may not match the service's traffic.
+For a dedicated executable, you can select the program directly instead. An executable exception also applies to other services sharing that program.
+
+Keep the service selection?</value>
+  </data>
 </root>
