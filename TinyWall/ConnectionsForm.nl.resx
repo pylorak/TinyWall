@@ -166,7 +166,7 @@
     <value>Toon actieve verbindingen</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>Toon geblokkeerde toepassingen (laatste 5 minuten)</value>
+    <value>Toon geblokkeerde toepassingen (in de laatste 5 minuten of de 30 meest recente vermeldingen)</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Verbindingen - TinyWall</value>

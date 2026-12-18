@@ -181,7 +181,7 @@
     <value>Показати активні з’єднання</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>Показати заблоковані програми (за останні 5 хв)</value>
+    <value>Показати заблоковані програми (за останні 5 хвилин або 30 найновіших записів)</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>З’єднання - TinyWall</value>

@@ -175,7 +175,7 @@
     <value>Zobrazit aktivní připojení</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>Zobrazit blokované aplikace (poslední 5 min)</value>
+    <value>Zobrazit blokované aplikace (za posledních 5 min nebo 30 nejnovějších záznamů)</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Připojení - TinyWall</value>

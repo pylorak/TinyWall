@@ -181,7 +181,7 @@
     <value>アクティブな接続を表示</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>ブロック済アプリを表示 (最後の 5 分間)</value>
+    <value>ブロックされたアプリを表示 (過去 5 分間または最新 30 件のエントリ)</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>接続 - TinyWall</value>

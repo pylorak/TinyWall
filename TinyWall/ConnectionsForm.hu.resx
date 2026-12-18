@@ -178,7 +178,7 @@
     <value>Aktív kapcsolatok</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>Blokkolt alkalmazások (max. elmúlt 5 percben)</value>
+    <value>Blokkolt alkalmazások (az elmúlt 5 percben vagy a 30 legújabb bejegyzés között)</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Kapcsolatok - TinyWall</value>

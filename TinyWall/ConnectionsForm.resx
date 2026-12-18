@@ -403,7 +403,7 @@
     <value>40</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>Show blocked apps (in last 5 mins)</value>
+    <value>Show blocked apps (in last 5 mins or 30 most recent entries)</value>
   </data>
   <data name="&gt;&gt;chkShowBlocked.Name" xml:space="preserve">
     <value>chkShowBlocked</value>

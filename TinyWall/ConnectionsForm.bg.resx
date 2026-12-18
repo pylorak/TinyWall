@@ -175,7 +175,7 @@
     <value>Покажи активни конекции</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>Покажи блокирани апликации (в последните 5 мин.)</value>
+    <value>Покажи блокирани приложения (през последните 5 мин. или 30-те най-нови записа)</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Конекции - TinyWall</value>

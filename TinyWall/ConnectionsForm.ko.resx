@@ -178,7 +178,7 @@
     <value>활성 연결 표시</value>
   </data>
   <data name="chkShowBlocked.Text" xml:space="preserve">
-    <value>차단된 앱 표시 (지난 2분 동안)</value>
+    <value>차단된 앱 표시 (최근 5분 또는 가장 최근 30개 항목)</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>인터넷 연결된 앱 - TinyWall</value>
